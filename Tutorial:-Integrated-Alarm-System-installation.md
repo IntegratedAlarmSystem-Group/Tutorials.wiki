@@ -10,10 +10,12 @@ It is based on the [latest IAS release](https://github.com/IntegratedAlarmSystem
 The URL to the kafka server must be known.
 For this tutorial we assume that kafka is running in the local host at port 9092 and binaries are in /opt/kafka.
 
+java must be installed.
+
 # IAS root
 
-Download and install the IAS Root from the IAS release page.
-We usually install the IAS in /opt but for this tutorial we install the IAS in the user home:
+Download and install the IAS root downloaded from the IAS release page.
+We usually install the IAS in /opt but, for this tutorial, we install it in the user home:
 
 ```
 ~> tar cvf IasRoot-v13.1.4.2.tgz
@@ -21,7 +23,22 @@ We usually install the IAS in /opt but for this tutorial we install the IAS in t
 bin  config  lib  LICENSE.md  logs  README.md  RELEASE.txt  tmp
 ```
 
-It creates a `IasRoot` folder that contains IAS binaries.
+In the home, create a folder named `IasCdb` to store the files of the IAS configuration database:
+```
+~> mkdir IasCdb
+```
+
+To setup the environment we write a shall script `~/.bashrc.d/ias.sh` that groups everything is needed to run the IAS:
+```
+export IAS_ROOT=~/IasRoot
+export IAS_CDB=~/IasCdb
+export KAFKA_HOME=/opt/kafka
+~/IasRoot/bin/ias-bash-profile
+```
+
+KAFKA_HOME environment variable is not required, as well as a local installation of kafka. 
+But it can be useful to have it especially while debugging the system.
+
 
 
 
