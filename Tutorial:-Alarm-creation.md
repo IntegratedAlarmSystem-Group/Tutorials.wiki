@@ -8,7 +8,7 @@ All the source codes and configuration scripts developed along this tutorial can
 
 # Prerequisite
 
-The Integrated Alarm System must be installed in the linux box. We assume that it has been installed from the tar file downloaded from a IAS release and unpacked in `/opt/
+The Integrated Alarm System must be installed in the linux box. We assume that it has been installed from the tar file downloaded from a IAS release and unpacked in `/opt/`.
 
 Kafka must already be installed, configured and running.
 The URL to the kafka server must be known.
