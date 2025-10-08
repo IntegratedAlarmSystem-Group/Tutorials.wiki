@@ -54,6 +54,7 @@ IAS_ROOT=/home/acaproni/IasRoot
 # Additional requirements
 
 There are other packages that are not installed by default in the operating system.
-* ` sudo dnf install  python3-confluent-kafka.x86_64`
+* `sudo dnf install  python3-confluent-kafka.x86_64`
+* [jep](https://github.com/ninia/jep) must be installed if you plan to write transfer functions in python
 
 
