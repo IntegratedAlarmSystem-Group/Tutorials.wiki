@@ -22,10 +22,11 @@ Read [[Tutorial: Integrated Alarm System installation]] if you need more informa
 
 We suppose to have an intelligent sensor that reads the temperature inside a fridge and periodically writes that temperature in a file. We want the alarm system to raise an alarm when the temperature gets greater than 10 degrees and clears the alarm when the temperature drops below 10 degrees.
 
-The input of the alarm system is the value of the sensor written in the file. The plugins are the IAS tools that get sensor values from a monitored system and send them to the IAS. 
+The input of the alarm system is the value of the sensor written in the file. 
+The plugins are the IAS tools that get values from a monitored system and send them to the IAS. 
 Our plugin reads the temperature from the file and sends it to the IAS.
 
-The IAS gets the temperature provided by the plugin and generate the alarm that will be clear or set depending on the value of the temperature.
+The IAS gets the temperature provided by the plugin and generates the alarm that will be clear or set depending on the value of the temperature.
 
 While the plugin requires some coding, the generation of the alarm out of the value of the temperature can be achieved by configuration and deployment.
 
