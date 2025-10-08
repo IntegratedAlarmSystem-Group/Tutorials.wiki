@@ -52,7 +52,8 @@ IAS_CONFIG_FOLDER=/home/acaproni/IasRoot/config
 IAS_ROOT=/home/acaproni/IasRoot
 ```
 
-:exclamation: Installing IAS from the tar file works if the version of python installed in the server matches with the one in the tar-file. For example FC42 ships python 3.13 with FC 40 (the ones used the build the tar) has v3.12. In that case you have to rename the folder `IasRoot/lib/pythonx.yy` to match the version of python of the server
+⚠️ Installing IAS from the tar file works if the version of python installed in the server matches with the one in the tar-file. For example FC42 ships python 3.13 but FC 40, the distribution used the build the tar, ships v3.12. In that case you have to rename the folder `IasRoot/lib/pythonx.yy` to match the version of your python server
+
 # Additional requirements
 
 There are other packages that are not installed by default in the operating system.
