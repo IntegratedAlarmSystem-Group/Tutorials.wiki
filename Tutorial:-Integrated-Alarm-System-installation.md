@@ -33,12 +33,22 @@ To setup the environment we write a shall script `~/.bashrc.d/ias.sh` that group
 export IAS_ROOT=~/IasRoot
 export IAS_CDB=~/IasCdb
 export KAFKA_HOME=/opt/kafka
-~/IasRoot/bin/ias-bash-profile
+. ~/IasRoot/bin/ias-bash-profile
+export PATH=$PATH:$IAS_ROOT/bin:$KAFKA_HOME/bin
 ```
 
 KAFKA_HOME environment variable is not required, as well as a local installation of kafka. 
 But it can be useful to have it especially while debugging the system.
 
+`ias-bash-profile` sets up other IAS environment variables to a default value:
+```
+~> env|grep IAS
+IAS_TMP_FOLDER=/home/acaproni/IasRoot/tmp
+IAS_LOGS_FOLDER=/home/acaproni/IasRoot/logs
+IAS_CDB=/home/acaproni/IasCdb
+IAS_CONFIG_FOLDER=/home/acaproni/IasRoot/config
+IAS_ROOT=/home/acaproni/IasRoot
+```
 
 
 
