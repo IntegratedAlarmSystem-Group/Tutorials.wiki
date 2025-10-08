@@ -23,6 +23,8 @@ We usually install the IAS in /opt but, for this tutorial, we install it in the 
 bin  config  lib  LICENSE.md  logs  README.md  RELEASE.txt  tmp
 ```
 
+# Environment
+
 In the home, create a folder named `IasCdb` to store the files of the IAS configuration database:
 ```
 ~> mkdir IasCdb
@@ -49,7 +51,9 @@ IAS_CDB=/home/acaproni/IasCdb
 IAS_CONFIG_FOLDER=/home/acaproni/IasRoot/config
 IAS_ROOT=/home/acaproni/IasRoot
 ```
+# Additional requirements
 
-
+There are other packages that are not installed by default in the operating system.
+* ` sudo dnf install  python3-confluent-kafka.x86_64`
 
 
