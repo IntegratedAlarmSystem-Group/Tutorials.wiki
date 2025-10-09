@@ -51,7 +51,7 @@ The configuration of the plugin is in [config/FilePlugin.json](https://github.co
 
 ```
 
-| id | The identifier of the plugin process |
+| id                | The identifier of the plugin process |
 | monitoredSystemId | the identified of the monitored system whose values the plugin sends to the IAS |
 
 # Source code
