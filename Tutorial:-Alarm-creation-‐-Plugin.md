@@ -38,12 +38,12 @@ The configuration of the plugin is in [config/FilePlugin.json](https://github.co
 ```
 { 
   "id":"TutorialFilePlugin",
-  "monitoredSystemId":"TutorialSystem",
+  "monitoredSystemId":"Fridge",
   "sinkServer":"localhost",
   "sinkPort":"9092",
   "props": [],
   "values":[
-    {"id":"FridgeTemperature",
+    {"id":"InnerTemperature",
     "refreshTime":"5000",
     "filter":"",
     "filterOptions":""}]
