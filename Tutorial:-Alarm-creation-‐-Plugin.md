@@ -20,10 +20,41 @@ The java plugin ultimately sends the values to the alarm system by sending them 
 
 # FilePlugin
 
-The source code of this tutorial is in the [repository](https://github.com/IntegratedAlarmSystem-Group/Tutorials/tree/main/FilePlugin)'.
+The source code of this tutorial is in [FilePlugin](https://github.com/IntegratedAlarmSystem-Group/Tutorials/tree/main/FilePlugin)'.
 
-The FilePlugin reads has a periodic task to read the value of the temperature and send that value to the alarm system.
+The FilePlugin reads has a periodic task to read the value of the temperature from the `temperature.txt` file and send that value to the alarm system.
+
+To build and run this plugin:
+```
+> cd FilePlugin
+> gradle build
+> src/main/bin/filePlugin.sh config/FilePlugin.json temperature.txt
+```
+
+# Configuration
+
+There are different ways to initialize a IAS Plugin, one possibility is to define a json configuration file and let the Plugin do all the magic automatically.
+The configuration of the plugin is in [config/FilePlugin.json](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/config/FilePlugin.json):
+```
+{ 
+  "id":"TutorialFilePlugin",
+  "monitoredSystemId":"TutorialSystem",
+  "sinkServer":"localhost",
+  "sinkPort":"9092",
+  "props": [],
+  "values":[
+    {"id":"FridgeTemperature",
+    "refreshTime":"5000",
+    "filter":"",
+    "filterOptions":""}]
+}
+
+```
+
+# Source code
 
 The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
 
 
+
+***
