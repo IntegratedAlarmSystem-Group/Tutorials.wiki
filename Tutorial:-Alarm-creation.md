@@ -38,7 +38,7 @@ The tutorial goes through the following steps
 * Plugin: write and run the plugin
 * IAS CDB configuration
 * Run the IAS tools: runs all the IAS tools required to generate alarms
-* Check the generation of the alarm: check if the alarm is present with the GUI and the CLI
+* Check the generation of the alarm: verify if the alarm is generated with the GUI and the CLI
 
 ***
 
