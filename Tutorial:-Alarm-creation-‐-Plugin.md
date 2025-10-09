@@ -24,6 +24,6 @@ The source code of this tutorial is in the [repository](https://github.com/Integ
 
 The FilePlugin reads has a periodic task to read the value of the temperature and send that value to the alarm system.
 
-The FilePlugin extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
+The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
 
 
