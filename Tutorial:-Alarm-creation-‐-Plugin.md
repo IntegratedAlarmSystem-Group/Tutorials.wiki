@@ -16,5 +16,5 @@ The plugin must know how to interface to the remote system for example through a
 Connection with the IAS will be done through the API provided by the IAS.
 The jar files of the IAS are in `$INTROOT/lib` and `$IAS_ROOT/lib/ExtLibs/`.
 
-The java plugin ultimately sends the values to the alarm system by sending them to a kafka topic called 
+The java plugin ultimately sends the values to the alarm system by sending them to a kafka topic called `PluginsKTopic`.
 
