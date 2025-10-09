@@ -8,3 +8,11 @@ Links to the API are available at the bottom of the [IAS wiki](https://github.co
 
 IAS allows to write plugins in Java and python.
 This tutorial shows the writing of a java plugin.
+
+# What a IAS plugin is
+
+A Plugin is a java program that gets values from the monitored system and sends those values to the IAS.
+The plugin must know how to interface to the remote system for example through an API, reading logs or files.
+Connection with the IAS will be done through the API provided by the IAS.
+The jar files of the IAS are in `$INTROOT/lib` and `$IAS_ROOT/lib/ExtLibs/`.
+
