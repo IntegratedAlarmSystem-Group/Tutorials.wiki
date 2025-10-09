@@ -31,3 +31,13 @@ The IAS gets the temperature provided by the plugin and generates the alarm that
 While the plugin requires some coding, the generation of the alarm out of the value of the temperature can be achieved by configuration and deployment.
 
 To see if the alarm system is working, the user changes the value in the file and read the value of the alarm.
+
+# Steps of the tutorial
+
+The tutorial goes through the following steps
+* Plugin: write and run the plugin
+* IAS CDB configuration
+* Run the IAS tools: runs all the IAS tools required to generate alarms
+* Check the generation of the alarm: check if the alarm is present with the GUI and the CLI
+
+<div style="text-align: right">Next ➡️</div>
