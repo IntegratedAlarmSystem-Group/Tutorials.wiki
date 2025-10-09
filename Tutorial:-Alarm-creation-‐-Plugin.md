@@ -51,6 +51,9 @@ The configuration of the plugin is in [config/FilePlugin.json](https://github.co
 
 ```
 
+| id | The identifier of the plugin process |
+| monitoredSystemId | the identified of the monitored system whose values the plugin sends to the IAS |
+
 # Source code
 
 The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
