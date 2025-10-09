@@ -40,4 +40,4 @@ The tutorial goes through the following steps
 * Run the IAS tools: runs all the IAS tools required to generate alarms
 * Check the generation of the alarm: check if the alarm is present with the GUI and the CLI
 
-<div style="text-align: right">Next ➡️</div>
+Next: Plugin ➡️
