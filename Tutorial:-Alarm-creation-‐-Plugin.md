@@ -61,6 +61,17 @@ The configuration of the plugin is in [config/FilePlugin.json](https://github.co
 | value             | A list of values that the plugin sends to the IAS; in this tutorial only a temperature |
 
 
+`value` contains one item for each value sent to the IAS.
+It describes how the plugins shall behave for each value
+
+
+| Property          | Value |
+| ----------------- | ------------- |
+| id | The identifier of the value; the code shall submit samples with the same name to the plugin |
+| refreshValue | The period (msecs) to send values to the IAS |
+| filter| A filter to apply before sending values to the IAS for example average or downsampling, not needed in the tutorial |
+| filterOptions | The options for the filter, if any |
+
 # Source code
 
 The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
