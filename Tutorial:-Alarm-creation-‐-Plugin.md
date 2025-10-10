@@ -149,6 +149,6 @@ To keep the editing of the file of the temperature easy for the user, in this tu
 
 In (16) `startReading` sends the sample to the plugin that, in turn sends it to the alarm system.
 
-# How to check if the plugin is sending the temperature to the IAS
+# Check if the plugin is sending data to the IAS
 ***
 ⬅️ Prev: [Alarm ceration tutorial](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation)
