@@ -77,7 +77,8 @@ It describes how the plugins shall behave for each value
 Only one java source file is needed for this simple plugin.
 
 The main function reads the configuration, instantiate the plugin and run it:
-'''
+
+```
 1  public static void main(String[] args) throws Exception {
      ...
 2     PluginFileConfig config = null;
@@ -95,7 +96,7 @@ The main function reads the configuration, instantiate the plugin and run it:
 14    plugin.start();
 15    plugin.startReading(3);
 16 }
-'''
+```
 
 The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
 
