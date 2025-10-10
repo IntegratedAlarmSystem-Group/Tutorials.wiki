@@ -75,6 +75,10 @@ It describes how the plugins shall behave for each value
 # Plugin source code
 
 Only one java source file is needed for this simple plugin.
+The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS:
+```
+public class FilePlugin extends Plugin {
+```
 
 The main function reads the configuration, instantiate the plugin and run it:
 
@@ -96,7 +100,15 @@ The main function reads the configuration, instantiate the plugin and run it:
 14 }
 ```
 
-The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
+The [PluginConfigReader](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/config/PluginConfigFileReader.java) is instantiated with the path of the file of the configuration (5) passed as first parameter in the command line..
+The constructor does not read the configuration: it is read by the `getPluginConfig()` in (6).
+
+The `FilePlugin`is built in (11) passing the configuration and the path of the file of temperature passed as second parameter in the command line.
+
+Line (12) starts the plugin: it begins getting samples, applying filters and sending data to the IAS.
+
+Line (13) starts the reading of the temperature from the file to send to the plugin for sending to the IAS.
+
 
 
 
