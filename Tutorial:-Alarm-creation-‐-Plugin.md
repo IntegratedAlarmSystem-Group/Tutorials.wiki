@@ -150,5 +150,24 @@ To keep the editing of the file of the temperature easy for the user, in this tu
 In (16) `startReading` sends the sample to the plugin that, in turn sends it to the alarm system.
 
 # Check if the plugin is sending data to the IAS
+
+If everything is working, the `FilePlugin` sends data to the kafka plugin named `PluginsKTopic` at the rate specified by the `refreshTime` attribute of the configuration of the temperature that in our example has been set to 5000 milliseconds.
+
+To check what is published in the topic you can use a kafka command or the `iasLogDumper` command.
+
+`iasLogDumper` is a useful helper to check the messages in all the kafka topic used by the IAS.
+Issue the following command to command to get and print messages for each value published by the plugins:
+```
+> iasLogDumper -b plugin
+```
+
+After awhile you should see string like the following that repeats about 5 seconds:
+```
+{"sampleTime":"2025-10-10T12:32:15.924","filteredTime":"2025-10-10T12:32:15.930","value":"5.0","id":"InnerTemperature","operationalMode":"UNKNOWN","validity":"RELIABLE","pluginID":"TutorialFilePlugin","monitoredSystemID":"Fridge","producedByPluginTime":"2025-10-10T12:32:15.987","publishTime":"2025-10-10T12:32:15.987"}
+```
+
+The json string shows the id and the value of the command, the name of the monitored system and its operational mode set to UNKNOWN by default (it can be changed by calling a function of the plugin and must be set accordingly to the state of the system).
+The validity shows if the value has been retrieved by the system fast enough.
+There are also a seto of timestamp that allows to check how fast the value passed  through the different parts of the system.
 ***
 ⬅️ Prev: [Alarm ceration tutorial](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation)
