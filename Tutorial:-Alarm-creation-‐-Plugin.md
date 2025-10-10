@@ -87,15 +87,13 @@ The main function reads the configuration, instantiate the plugin and run it:
 5       PluginConfigFileReader jsonFileReader = new PluginConfigFileReader(file);
 6       config = jsonFileReader.getPluginConfig().get(1,TimeUnit.MINUTES);
 7     } catch (Throwable t) {
-8       System.out.println(t.getMessage());
-9       t.printStackTrace(System.err);
-10       System.exit(1);
-11     }
-12
-13    FilePlugin plugin = new FilePlugin(config, args[1]);
-14    plugin.start();
-15    plugin.startReading(3);
-16 }
+8       ...
+9     }
+10
+11    FilePlugin plugin = new FilePlugin(config, args[1]);
+12    plugin.start();
+13    plugin.startReading(3);
+14 }
 ```
 
 The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
