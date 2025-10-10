@@ -72,7 +72,30 @@ It describes how the plugins shall behave for each value
 | filter| A filter to apply before sending values to the IAS for example average or downsampling, not needed in the tutorial |
 | filterOptions | The options for the filter, if any |
 
-# Source code
+# Plugin source code
+
+Only one java source file is needed for this simple plugin.
+
+The main function reads the configuration, instantiate the plugin and run it:
+'''
+1  public static void main(String[] args) throws Exception {
+     ...
+2     PluginFileConfig config = null;
+3     try {
+4       File file = new File(args[0]);
+5       PluginConfigFileReader jsonFileReader = new PluginConfigFileReader(file);
+6       config = jsonFileReader.getPluginConfig().get(1,TimeUnit.MINUTES);
+7     } catch (Throwable t) {
+8       System.out.println(t.getMessage());
+9       t.printStackTrace(System.err);
+10       System.exit(1);
+11     }
+12
+13    FilePlugin plugin = new FilePlugin(config, args[1]);
+14    plugin.start();
+15    plugin.startReading(3);
+16 }
+'''
 
 The [FilePlugin.java](https://github.com/IntegratedAlarmSystem-Group/Tutorials/blob/main/FilePlugin/src/main/java/org/eso/ias/tutorial/fileplugin/FilePlugin.java) extends the [Plugin](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Plugin.java) class of the IAS. 
 
