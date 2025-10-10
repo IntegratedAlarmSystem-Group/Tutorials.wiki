@@ -101,7 +101,7 @@ The main function reads the configuration, instantiate the plugin and run it:
 ```
 
 The [PluginConfigReader](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/config/PluginConfigFileReader.java) is instantiated with the path of the file of the configuration (5) passed as first parameter in the command line..
-The constructor does not read the configuration: it is read by the `getPluginConfig()` in (6).
+The constructor does not read the configuration: it is red by the `getPluginConfig()` in (6).
 
 The `FilePlugin`is built in (11) passing the configuration and the path of the file of temperature passed as second parameter in the command line.
 
@@ -109,8 +109,46 @@ Line (12) starts the plugin: it begins getting samples, applying filters and sen
 
 Line (13) starts the reading of the temperature from the file to send to the plugin for sending to the IAS.
 
+```
+1 public void startReading(long intervalSeconds) {
+2       Runnable task = () -> {
+3           try (BufferedReader reader = new BufferedReader(new FileReader(filePath))) {
+4               String firstLine = reader.readLine();
+5               if (firstLine!=null) {
+6                 logger.info("Temperature from file: {}",firstLine);
+7                 Float temperature=null;
+8                 try {
+9                   temperature = Float.valueOf(firstLine.trim());
+10                } catch (NumberFormatException nfe) {
+11                  logger.error("Cannot convert {} to float", firstLine);
+12                  return;
+13                }
+14                Sample s = new Sample(temperature, System.currentTimeMillis());
+15                 try {
+16                   updateMonitorPointValue(valueId, temperature);
+17                  logger.info("Sample with ID {} and value {} sent to the Plugin", valueId, temperature);
+18                } catch (PluginException e) {
+19                  logger.error("Error sending value {} with id {} to plugin", temperature, valueId, e);
+20                  e.printStackTrace();
+21                }
+22              }              
+23          } catch (IOException e) {
+24              logger.error("Error {} reading temperature from file {}" + e.getMessage(), filePath);
+25          }
+26      };
+27
+28      scheduler.scheduleAtFixedRate(task, 0, intervalSeconds, TimeUnit.SECONDS);
+29  }
+```
 
+`startReading` periodically (28) reads the temperature from the file executing the `task` function (2).
 
+The temperature is packed in a [Sample](https://github.com/IntegratedAlarmSystem-Group/ias/blob/develop/Plugin/src/main/java/org/eso/ias/plugin/Sample.java) (14) together with the actual timestamp.
+Normally the `Sample` get the timestamp when the value has been read as given from the monitored system,
+To keep the editing of the file of the temperature easy for the user, in this tutorial we did not require to have the timestamp in the file of temperature.
 
+In (16) `startReading` sends the sample to the plugin that, in turn sends it to the alarm system.
+
+# How to check if the plugin is sending the temperature to the IAS
 ***
 ⬅️ Prev: [Alarm ceration tutorial](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation)
