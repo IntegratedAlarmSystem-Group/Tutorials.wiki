@@ -12,7 +12,7 @@ This tutorial guides you through the definition of a yaml CDB.
 
 The ias [ConfigurtionDatabase wiki](https://github.com/IntegratedAlarmSystem-Group/ias/wiki/ConfigurationDatabase) contains further information about the IAS CDB.
 
-The following is the structure of the folders of the CDB:
+The following is the structure of the CDB:
 ```
 CDB
  |-ias.yaml
