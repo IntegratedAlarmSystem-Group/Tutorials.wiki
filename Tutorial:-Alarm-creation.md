@@ -36,7 +36,7 @@ To see if the alarm system is working, the user changes the value in the file an
 
 The tutorial goes through the following steps
 * [Plugin](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Plugin): write and run the plugin
-* [IAS CDB](Tutorial: Alarm creation ‐ CDB) configuration
+* [IAS CDB](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-CDB) configuration
 * Run the IAS tools: runs all the IAS tools required to generate alarms
 * Check the generation of the alarm: verify if the alarm is generated with the GUI and the CLI
 
