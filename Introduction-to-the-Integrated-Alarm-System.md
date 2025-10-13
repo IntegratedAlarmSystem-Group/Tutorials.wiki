@@ -3,7 +3,7 @@
 This wiki page give an overview of the Integrated Alarm system.
 It describes the flow of the data and the main tools of the IAS.
 
-The Integrated Alarm System is a distributed software system that gets values from a monitored software system and generates alarms to show to the users, usually the operators of the system.
+The Integrated Alarm System is a distributed software system that gets values from a monitored system and generates alarms to show to the users, usually the operators of the system.
 During an abnormal situation, a monitored software system triggers the generation of a burst of alarms: the main goal of the alarm system is to show the the alarms that pertain to the root cause of a problem hiding the alarms that are a consequence of the main failure.
 Hiding non relevant alarms helps solving the problem in a shortest time avoiding that the operators of the system get distracted by useless information.
 
