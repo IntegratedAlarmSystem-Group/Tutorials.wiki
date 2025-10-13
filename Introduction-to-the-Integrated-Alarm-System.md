@@ -9,6 +9,6 @@ Hiding non relevant alarms helps solving the problem in a shortest time avoiding
 
 Examples of monitored systems are the plants, astronomical observatories.
 The alarm system ingests the values produced by the monitored system and, in case of failures, produces one or more alarms applying a set of rules, its knowledge base.
-The alrms are finally presented to the operators in such a way that the can identify the cause of the failure and start the action to fix it.
+The alarms are finally presented to the operators in such a way that they can quickly identify the main cause of the failure and start the action to fix it.
 
 ***
