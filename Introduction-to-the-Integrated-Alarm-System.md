@@ -11,4 +11,8 @@ Examples of monitored systems are the plants, astronomical observatories.
 The alarm system ingests the values produced by the monitored system and, in case of failures, produces one or more alarms applying a set of rules, its knowledge base.
 The alarms are finally presented to the operators in such a way that they can quickly identify the main cause of the failure and start the action to fix it.
 
+The alarm is a communication to the user  of a problem in the monitored system that requires an immediate intervention. 
+If a problem does not require an intervention, no alarm shall be displayed to the user
+
+
 ***
