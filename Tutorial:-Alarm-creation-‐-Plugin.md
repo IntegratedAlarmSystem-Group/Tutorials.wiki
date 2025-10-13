@@ -161,13 +161,13 @@ Issue the following command to command to get and print messages for each value 
 > iasLogDumper -b plugin
 ```
 
-After awhile you should see string like the following that repeats about 5 seconds:
+After awhile you should see strings like the following that repeat about 5 seconds:
 ```
 {"sampleTime":"2025-10-10T12:32:15.924","filteredTime":"2025-10-10T12:32:15.930","value":"5.0","id":"InnerTemperature","operationalMode":"UNKNOWN","validity":"RELIABLE","pluginID":"TutorialFilePlugin","monitoredSystemID":"Fridge","producedByPluginTime":"2025-10-10T12:32:15.987","publishTime":"2025-10-10T12:32:15.987"}
 ```
 
 The json string shows the id and the value of the command, the name of the monitored system and its operational mode set to UNKNOWN by default (it can be changed by calling a function of the plugin and must be set accordingly to the state of the system).
 The validity shows if the value has been retrieved by the system fast enough.
-There are also a seto of timestamp that allows to check how fast the value passed  through the different parts of the system.
+There are also a set of timestamps that allow to check how fast the value passed through the different parts of the system.
 ***
 ⬅️ Prev: [Alarm ceration tutorial](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation)
