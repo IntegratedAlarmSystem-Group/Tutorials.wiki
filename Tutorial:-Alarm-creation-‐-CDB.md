@@ -51,3 +51,19 @@ bsdbUrl: "127.0.0.1:9092"
 `iasCdbChecker` reads all the CDB and checks for its correctness.
 It generates a rich set of logs that could be useful to browse but all the problems are logged as ERROR log messages to make it easy to recognize them.
 
+## IASIO
+
+IASIO contains one single file, `iasios.yaml`:
+```
+CDB
+ | ias.yaml
+ | ASCE
+ | CLIENT
+ | DASU
+ | IASIO
+   | iasios.yaml
+ | PLUGIN
+ | Supervisor
+ | TEMPLATE
+ | TF
+```
