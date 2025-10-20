@@ -97,3 +97,6 @@ For this tutorial there are only two IASIOs: the temperature provided by the plu
   shortDesc: "The temperature of the fridge is too high"
   iasType: "ALARM"
 ```
+
+Up to now the tutorial has described general properties of the IAS including what datapoints it recognizes.
+From now on, this this tutorial describes what the alarm system has to do to raise an alarm when the temperature of the inner of the fridge grows over a threshold
