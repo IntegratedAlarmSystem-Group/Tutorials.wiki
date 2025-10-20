@@ -47,7 +47,7 @@ hbFrequency: 5
 bsdbUrl: "127.0.0.1:9092"
 ```
 
-:bulb: To check if the CDB is correct use `iasCdbChecker -j <folder>` where folder is the directory that contains the `CDB` fodler. 
+:bulb: To check if the CDB is correct use `iasCdbChecker -j <folder>` where folder is the parent directory of `CDB`. 
 `iasCdbChecker` reads all the CDB and check for its correctness.
 It generates a rich set of logs that could be useful to browse but all the problems are logged as ERROR log messages to make it easy to recognize them
 
