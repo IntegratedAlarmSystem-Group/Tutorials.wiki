@@ -37,3 +37,17 @@ CDB
 - bsdbUrl: the URL of the back stage database i.e. kafka (localhost:9092 by default)
 - smtp: the URL of the SMTP server to send email, in the form username:password@hostname (this will be changed as put a password in clear)
 
+For this tutorial, we define a minimal `CDB/ias.yaml`:
+```
+---
+logLevel: "INFO"
+refreshRate: 5
+validityThreshold: 10
+hbFrequency: 5
+bsdbUrl: "127.0.0.1:9092"
+```
+
+:bulb: To check if the CDB is correct use `iasCdbChecker -j <folder>` where folder is the directory that contains the `CDB` fodler. 
+`iasCdbChecker` reads all the CDB and check for its correctness.
+It generates a rich set of logs that could be useful to browse but all the problems are logged as ERROR log messages to make it easy to recognize them
+
