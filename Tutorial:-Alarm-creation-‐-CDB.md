@@ -6,7 +6,7 @@ It is composed of a set of json or yaml files to configure the general propertie
 The path of the CDB must be set in the `$IAS_CDB` environment variable: it points to a folder that contains a subfolder named `CDB`: all the IAS configuration is contained in that subfolder.
 
 When editing your CDB, we suggest to start from  an existing database and customize for your needs.
-Examples of CDBs can be found in [Cdb](https://github.com/IntegratedAlarmSystem-Group/ias/tree/develop/Cdb/src/test) and in [CdbChecker].(https://github.com/IntegratedAlarmSystem-Group/ias/tree/develop/CdbChecker/src/test/CDB)
+Examples of CDBs can be found in [Cdb](https://github.com/IntegratedAlarmSystem-Group/ias/tree/develop/Cdb/src/test) and in [CdbChecker](https://github.com/IntegratedAlarmSystem-Group/ias/tree/develop/CdbChecker/src/test/CDB)
 
 This tutorial guides you through the definition of a yaml CDB.
 
