@@ -27,7 +27,7 @@ CDB
 ```
 
 # `ias.yaml`
-`ias.yaml` is at the root of the IAS CDB and defines properties shared between all the tool of the alarm system:
+`ias.yaml`, located at the root of the IAS CDB, defines properties shared between all the tool of the alarm system:
 
 | Field             | Descrition    |
 | ----------------- | ------------- |
