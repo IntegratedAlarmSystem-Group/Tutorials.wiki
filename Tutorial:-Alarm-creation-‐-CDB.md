@@ -77,7 +77,7 @@ The configuration of each IASIO is given by the following fields:
 | ----------------- | ------------- |
 | id | the unique identifier of the IASIO |
 | shortDesc | An optional short description of the IASIO |
-| iasType | The type of the IASIO iee. one between LONG, INT, SHORT, BYTE, DOUBLE, FLOAT, BOOLEAN, CHAR, STRING, , ARRAYOFDOUBLES, ARRAYOFLONGS and  ALARM |
+| iasType | The type of the IASIO iee. one between LONG, INT, SHORT, BYTE, DOUBLE, FLOAT, BOOLEAN, CHAR, STRING, ARRAYOFDOUBLES, ARRAYOFLONGS and  ALARM |
 | docUrl | The URL to open to get a detailed descritpion of IASIO (optional) |
 | templateId | The ID to use for templated alarms (optional) |
 | canShelve | For alarms (optional, defaults to false) says if the user can shelve the alarm |
