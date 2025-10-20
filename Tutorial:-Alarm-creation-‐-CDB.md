@@ -15,7 +15,7 @@ The ias [ConfigurationDatabase wiki](https://github.com/IntegratedAlarmSystem-Gr
 The following is the structure of the CDB:
 ```
 CDB
- |-ias.yaml
+ | ias.yaml
  | ASCE
  | CLIENT
  | DASU
