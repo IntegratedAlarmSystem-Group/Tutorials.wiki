@@ -25,3 +25,15 @@ CDB
  | TEMPLATE
  | TF
 ```
+
+# `ias.yaml`
+
+`ias.yaml` is at the root of the IAS CDB and defines properties shared between all the tool of the alarm system:
+- logLevel: the log level, can be overridden by each tool
+- props: a set of properties, in the form `name, value`, allows to inject custom properties into the alarm system
+- refreshRate: the rate at which the data point shall be refreshed i.e. sent to the IAS even if their values did not change
+- validityThreshold: the threshold (in seconds) to invalidate the data points of the alarm system i.e. datapoints whose value is not refreshed before the threshold are marked as INVALID
+- hbFrequency: the period (in seconds) at which each tool sends the heartbeat
+- bsdbUrl: the URL of the back stage database i.e. kafka (localhost:9092 by default)
+- smtp: the URL of the SMTP server to send email, in the form username:password@hostname (this will be changed as put a password in clear)
+
