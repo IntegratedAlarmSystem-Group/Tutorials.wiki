@@ -27,10 +27,10 @@ CDB
 ```
 
 # `ias.yaml`
+`ias.yaml` is at the root of the IAS CDB and defines properties shared between all the tool of the alarm system:
 
 | Field             | Descrition    |
 | ----------------- | ------------- |
-| ias.yaml | is at the root of the IAS CDB and defines properties shared between all the tool of the alarm system | 
 | logLevel | the log level, can be overridden by each tool |
 | props | an optional set of properties, in the form `name, value`, allows to inject custom properties into the alarm system |
 | refreshRate | the rate at which the data point shall be refreshed i.e. sent to the IAS even if their values did not change |
