@@ -295,3 +295,16 @@ The `MinaMaxThresholdTF` compares the input against a min and a max threshold in
 For the scope of this tutorial, we only need to set highOn so that talarm is set when the temperature is greater then highOn and cleared when it is lower than highOn.
 
 The configuration of the ASCE is:
+```
+---
+id: "TemperatureAsce"
+inputIDs: [ "InnerTemperature" ]
+dasuID: "TemperatureDasu"
+outputID: "HighTempAlarm"
+transferFunctionID: "org.eso.ias.asce.transfer.impls.MinMaxThresholdTF"
+props:
+- name: "org.eso.ias.tf.minmaxthreshold.highOn"
+  value: "10"
+```
+
+If everything has been done correctly, `iasCdbChecker` shall terminate without any error log.
