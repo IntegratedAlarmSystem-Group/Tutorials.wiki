@@ -143,3 +143,9 @@ logLevel: "INFO"
 dasusToDeploy:
 - dasuId: "TemperatureDasu"
 ```
+
+Note that running `iasCdbChecker` against this CDB returns an error because it detects that the DASU to be run inside the Supervisor has not been configured:
+```
+--:--:--.--- |ERROR| [CdbChecker.scala:110] [main] Error getting Supervisor [TutorialSupervisor] from CDB:
+org.eso.ias.cdb.IasCdbException: DASU [TemperatureDasu] not found for supevisor [TutorialSupervisor]
+```
