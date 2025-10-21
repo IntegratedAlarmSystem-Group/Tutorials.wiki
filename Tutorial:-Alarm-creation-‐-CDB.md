@@ -108,3 +108,20 @@ For our case we have one Supervisor that instantiates one DASU that takes the te
 The Supervisor must have a unique identifier, `TutorialSupervisor`.
 Also the DASU must have a unique identifier, `TemperatureDasu`.
 Even if not mandatory, we suggest to avoid using the same identifiers for DASUs and Supervisors: unique identifiers simplify debugging and the reading of the logs.
+
+The configurations of the Supervisors go in `CDB/Supervisor`: one file for each supervisor whose name matches with the identifier of the supervisor.
+For this tutorial we write `Cdb/Supervisor/TutorialSupervisor.yaml`:
+```
+CDB
+ | ias.yaml
+ | ASCE
+ | CLIENT
+ | DASU
+ | IASIO
+   | iasios.yaml
+ | PLUGIN
+ | Supervisor
+   | TutorialSupervisor.yaml
+ | TEMPLATE
+ | TF
+```
