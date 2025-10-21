@@ -286,4 +286,12 @@ This helps for reusability: the ASCEs reuse the same TF (i.e. the same code) wit
 
 The properties to configure to customize each TF are (or shall be) provided in the documentation of the TF.
 
+The `MinaMaxThresholdTF` compares the input against a min and a max threshold including hysteresis achieved by setting the following properties:
+- org.eso.ias.tf.minmaxthreshold.highOn : the (high) alarm is activated when the value of the input is greater then HighON
+- org.eso.ias.tf.minmaxthreshold.highOff: if the (high) alarm is active and the value of the input goes below HighOFF, then the alarm is deactivated
+- org.eso.ias.tf.minmaxthreshold.lowOn: the (low) alarm is activated when the value of the input is below LowON
+- org.eso.ias.tf.minmaxthreshold.lowOff: if the (low) alarm is active and the value of the input becomes greater then LowOFF, then the alarm is deactivated
+
+For the scope of this tutorial, we only need to set highOn so that talarm is set when the temperature is greater then highOn and cleared when it is lower than highOn.
+
 The configuration of the ASCE is:
