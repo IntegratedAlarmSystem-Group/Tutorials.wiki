@@ -193,6 +193,6 @@ The configuration of `TemperatureDasu` then is:
 ```
 ---
 asceIDs: [ "TemperatureAsce" ]
-outputId: "OUTID-DASU1"
-id: "DasuID1"
+outputId: "HighTempAlarm"
+id: "TemperatureDasu"
 ```
