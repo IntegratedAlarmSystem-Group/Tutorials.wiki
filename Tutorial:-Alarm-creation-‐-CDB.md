@@ -201,3 +201,37 @@ Running `iasCdbChecker` at this stage shows that something is still missing:
 --:--:--.--- |ERROR| [CdbChecker.scala:110] [main] Error getting Supervisor [TutorialSupervisor] from CDB:
 org.eso.ias.cdb.IasCdbException: Inconsistent DASU record: ASCE [TemperatureAsce] not found in CDB
 ```
+
+## ASCE
+
+The ASCE is the computational unit that produces the output applying the TF to the inputs.
+
+The configurations of the ASCEs go in `CDB/ASCE` and, as for the supervisors and the DASUs, the configuration of each ASCE must be written in a file named with the ID of the ASCE plus the yaml extension:
+```
+CDB
+ | ias.yaml
+ | ASCE
+    | TemperatureAsce.yaml
+ | CLIENT
+ | DASU
+   | TemperatureDasu.yaml
+ | IASIO
+   | iasios.yaml
+ | PLUGIN
+ | Supervisor
+   | TutorialSupervisor.yaml
+ | TEMPLATE
+ | TF
+```
+
+The configuration of a ASCE consists of:
+
+| Field             | Description    |
+| ----------------- | -------------  |
+| id | The identifier of the ASCE that must match with the name of the file without extension |
+| dasuID | The ID of the DASU that uses this ASCE |
+| outputID | The ID of the output produced by the ASCE |
+| inputIDs | The Ids of the IASIOs in input |
+| transferFunctionID | the identifier of the TF that makes the calculation |
+| templateID | The ID to use for templated ASCEs (optional) |
+| props | A set of properties (in the form `name`, `value` to pass to the ASCE |
