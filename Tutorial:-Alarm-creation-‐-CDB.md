@@ -92,7 +92,6 @@ For this tutorial there are only two IASIOs: the temperature provided by the plu
 - id: "InnerTemperature"
   shortDesc: "Inner temperature of the fridge"
   iasType: "DOUBLE"
-  sound: "NONE"
 - id: "HighTempAlarm"
   shortDesc: "The temperature of the fridge is too high"
   iasType: "ALARM"
