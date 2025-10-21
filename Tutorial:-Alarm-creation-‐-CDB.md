@@ -196,3 +196,8 @@ asceIDs: [ "TemperatureAsce" ]
 outputId: "HighTempAlarm"
 id: "TemperatureDasu"
 ```
+Running `iasCdbChecker` at this stage shows that something is still missing:
+```
+--:--:--.--- |ERROR| [CdbChecker.scala:110] [main] Error getting Supervisor [TutorialSupervisor] from CDB:
+org.eso.ias.cdb.IasCdbException: Inconsistent DASU record: ASCE [TemperatureAsce] not found in CDB
+```
