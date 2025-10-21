@@ -279,3 +279,11 @@ The configuration of a ASCE consists of:
 | transferFunctionID | the identifier of the TF that makes the calculation |
 | templateID | The ID to use for templated ASCEs (optional) |
 | props | A set of properties (in the form `name`, `value` to pass to the ASCE |
+
+The props field is the way we customize a generic TF run by an ASCE.
+In our case, to configure the threshold to generate an alarm by the ASCE, the threshold is defined as a property.
+This helps for reusability: the ASCEs reuse the same TF (i.e. the same code) with a different set of inputs and thresholds as defined in their configurations.
+
+The properties to configure to customize each TF are (or shall be) provided in the documentation of the TF.
+
+The configuration of the ASCE is:
