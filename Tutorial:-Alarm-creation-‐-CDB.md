@@ -155,5 +155,22 @@ org.eso.ias.cdb.IasCdbException: DASU [TemperatureDasu] not found for supevisor 
 The Supervisor runs the DASU according to the given configuration.
 In this example it runs only one DASU whose identifier is `TemperatureDasu`.
 
-The DASU is a software tool that gets the inputs and produces an output an IASIO in fact, an IASIO has a type that can be alarm or something else.
+The DASU is a software tool that gets the inputs and produces an output, an IASIO: an IASIO has a type that can be alarm or something else.
 Our DASU takes the temperature in input and produces an IASIO of type ALARM.
+
+The configurations of the DASUs go in `CDB/DASU` and, as for the supervisors, the configuration of each DASU must written in a file named with the ID of the DASU plus the yaml extension:
+```
+CDB
+ | ias.yaml
+ | ASCE
+ | CLIENT
+ | DASU
+   | TemperatureDasu.yaml
+ | IASIO
+   | iasios.yaml
+ | PLUGIN
+ | Supervisor
+   | TutorialSupervisor.yaml
+ | TEMPLATE
+ | TF
+```
