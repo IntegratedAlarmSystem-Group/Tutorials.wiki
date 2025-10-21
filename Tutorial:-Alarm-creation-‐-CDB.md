@@ -149,3 +149,11 @@ Note that running `iasCdbChecker` against this CDB returns an error because it d
 --:--:--.--- |ERROR| [CdbChecker.scala:110] [main] Error getting Supervisor [TutorialSupervisor] from CDB:
 org.eso.ias.cdb.IasCdbException: DASU [TemperatureDasu] not found for supevisor [TutorialSupervisor]
 ```
+
+## DASU
+
+The Supervisor runs the DASU according to the given configuration.
+In this example it runs only one DASU whose identifier is `TemperatureDasu`.
+
+The DASU is a software tool that gets the inputs and produces an output an IASIO in fact, an IASIO has a type that can be alarm or something else.
+Our DASU takes the temperature in input and produces an IASIO of type ALARM.
