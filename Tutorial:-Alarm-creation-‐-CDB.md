@@ -98,4 +98,13 @@ For this tutorial there are only two IASIOs: the temperature provided by the plu
 ```
 
 Up to now the tutorial has described general properties of the IAS including what datapoints it recognizes.
-From now on, this this tutorial describes what the alarm system has to do to raise an alarm when the temperature of the inner of the fridge grows over a threshold
+From now on, this this tutorial describes what the alarm system has to do to raise an alarm when the temperature of the inner of the fridge grows over a threshold.
+
+## Supervisor
+
+The Supervisor is the computational unit that hosts the DASUs that generate the alarms.
+For our case we have one Supervisor that instantiates one DASU that takes the temperature provided by the plugin, compares the temperature with the threshold and finally generates the alarm (that can be clear or set).
+
+The Supervisor must have a unique identifier, `TutorialSupervisor`.
+Also the DASU must have a unique identifier, `TemperatureDasu`.
+Even if not mandatory, we suggest to avoid using the same identifiers for DASUs and Supervisors: unique identifiers simplify debugging and reading of the logs.
