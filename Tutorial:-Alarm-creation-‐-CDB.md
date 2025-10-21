@@ -8,9 +8,9 @@ The path of the CDB must be set in the `$IAS_CDB` environment variable: it point
 When editing your CDB, we suggest to start from  an existing database and customize for your needs.
 Examples of CDBs can be found in [Cdb](https://github.com/IntegratedAlarmSystem-Group/ias/tree/develop/Cdb/src/test) and in [CdbChecker](https://github.com/IntegratedAlarmSystem-Group/ias/tree/develop/CdbChecker/src/test/CDB)
 
-This tutorial guides you through the definition of a yaml CDB.
+This tutorial guides you through the definition of a yaml CDB and suggests the order to write the files.
 
-The ias [ConfigurationDatabase wiki](https://github.com/IntegratedAlarmSystem-Group/ias/wiki/ConfigurationDatabase) contains further information about the IAS CDB.
+The IAS [ConfigurationDatabase wiki](https://github.com/IntegratedAlarmSystem-Group/ias/wiki/ConfigurationDatabase) contains further information about the IAS CDB.
 
 The following is the structure of the CDB:
 ```
