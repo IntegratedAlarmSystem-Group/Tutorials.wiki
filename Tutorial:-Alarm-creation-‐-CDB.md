@@ -125,3 +125,21 @@ CDB
  | TEMPLATE
  | TF
 ```
+
+The CDB entry for a Supervisor consists of the followings:
+| Field             | Descrition    |
+| ----------------- | ------------- |
+| id | The identifier of the Supervisor that must match with the name of the file without extension |
+| hostName | The name of the host where the Supervisor runs (it is mandatory but ignored and will be removed in future releases |
+| logLevel | The level of the logs produced by the Supervisor |
+| dasuToDeploy | A set of DASU to be run in the Supervisor |
+
+The configuration for our Supervisor is:
+```
+---
+id: "TutorialSupervisor"
+hostName: "host.name.org"
+logLevel: "INFO"
+dasusToDeploy:
+- dasuId: "TemperatureDasu"
+```
