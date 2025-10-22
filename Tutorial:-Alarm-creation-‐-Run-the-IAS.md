@@ -8,4 +8,7 @@ It also shows how data is manipulated and moves between the tools and kafka topi
 The first step, i.e. from the source of data of the monitored system (the file in our example) to the back stage database (BSDB, kafka for instance) has been already proven to work in the Plugin section of this tutorial.
 The temperature is in the BSDB: the IAS can pick it up from the BSDB and start processing it.
 
+<img width="351" height="109" alt="DataFlow-Plugin" src="https://github.com/user-attachments/assets/d70db539-8246-4a66-b5a1-e85bb95c1cc1" />
+
 ## Converter
+
