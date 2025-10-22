@@ -99,6 +99,10 @@ Note that both the converter and the supervisor pushes IASIOs in the core core t
 
 As we saw in the CDB configuration, the Supervisor instantiates DASUs that, in turn instantiate ASCEs.
 
+The purpose of the Supervisor is to allow to run several DASUs in the same process otherwise the IAS needs a process for alarm it generates.
+
+
+
 ***
 
 ⬅️ Prev: [CDB](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-CDB)
