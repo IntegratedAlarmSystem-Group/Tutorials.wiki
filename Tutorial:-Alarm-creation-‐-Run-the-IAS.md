@@ -31,4 +31,4 @@ To run the converter issue:
 ```
 
 The command line takes two parameters: the identifier of the converter and the path to the CDB (the parent folder of `CDB`)
-We suggest to use unique identifier for all the IAS tools.
+We suggest to use unique identifiers for all the IAS tools.
