@@ -73,3 +73,22 @@ From the moment it produces the first output, the Supervisor pushes the output i
 That behavior can be checked by killing the plugin or the supervisor: the temperature is not push anymore in the core topic but the supervisor continues pushing the output.
 To signal that the output provided by the Supervisor might not reflect the status of the monitored system (the temperature could have changed by the plugin is not sending the new value), the Supervisor marks that output with UNRELIABLE **validity**. 
 IF the plugin is restarted, the output of the Supervisor becomes RELIABLE again.
+
+At this point we can start the Supervisor:
+```
+> iasSupervisor TutorialSupervisor -j <CdbParentFolder>
+```
+
+And check, in the core topic, if it publishes the alarm:
+```
+> iasLogDumper -b core
+...
+{ "value":"CLEAR_ACK:MEDIUM",
+  "productionTStamp":"2025-10-22T08:55:36.962",
+  "sentToBsdbTStamp":"2025-10-22T08:55:37.5",
+  "depsFullRunningIds":["(Fridge:MONITORED_SOFTWARE_SYSTEM)@(TutorialFilePlugin:PLUGIN)@(ConverterID:CONVERTER)@(InnerTemperature:IASIO)"],
+  "props":{"actualValue":"5.0"},
+  "mode":"UNKNOWN",
+  "iasValidity":"RELIABLE",
+  "fullRunningId":"(TutorialSupervisor:SUPERVISOR)@(TemperatureDasu:DASU)@(TemperatureAsce:ASCE)@(HighTempAlarm:IASIO)","valueType":"ALARM"}
+```
