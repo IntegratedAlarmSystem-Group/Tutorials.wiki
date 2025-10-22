@@ -38,7 +38,7 @@ The tutorial goes through the following steps
 * [Plugin](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Plugin): write and run the plugin
 * [IAS CDB](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-CDB) configuration
 * [Run the IAS](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Run-the-IAS): runs all the IAS tools required to generate alarms
-* The GUI to get alarm
+* [The GUI](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Alarm-table-GUI) to get alarms
 
 ***
 
