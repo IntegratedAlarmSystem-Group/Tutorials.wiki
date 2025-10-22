@@ -110,7 +110,8 @@ The picture below shows the Supervisor we run for this tutorial:
 
 <img width="660" height="241" alt="SupDasuAsce" src="https://github.com/user-attachments/assets/d02637bc-a3df-4b02-a57d-7e7a004c8c39" />
 
-
+The Supervisor reads the temperature from the BSDB (1) then it forwards the input to the DASU (2). 
+The DASU forward the input the ASCE (3) that produces the output that is finally pushed in the BSDB (4).
 ***
 
 ⬅️ Prev: [CDB](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-CDB)
