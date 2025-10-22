@@ -23,3 +23,10 @@ The converter:
 
 <img width="410" height="182" alt="Converter" src="https://github.com/user-attachments/assets/1afb867e-4dff-4342-b799-fe6d0076fc81" />
 
+To run the converter issue:
+```
+> iasConverter ConverterID -j <CdbParentFolder>
+```
+
+The command line takes two parameters: the identifier of the converter and the path to the CDB (the parent folder of `CDB`)
+We suggest to use unique identifier for all the IAS tools.
