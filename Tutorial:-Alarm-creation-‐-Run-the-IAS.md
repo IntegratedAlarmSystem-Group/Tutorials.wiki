@@ -99,19 +99,30 @@ Note that both the converter and the supervisor pushes IASIOs in the core core t
 
 As we saw in the CDB configuration, the Supervisor instantiates DASUs that, in turn instantiate ASCEs.
 
-The purpose of the Supervisor is to allow to run several DASUs in the same process otherwise the IAS needs a process for alarm it generates.
-This tutorial actually shows that it is possible to have one process to generate one single IASIOs but the Supervisor is more powerful.
+The purpose of the Supervisor is to run several DASUs in the same process otherwise the IAS needs a process for each alarm it generates that in operation means to spawn too many processes.
+This tutorial actually shows that it is still possible to have one process to generate one single IASIOs but the Supervisor is more powerful.
 
 Each DASU must instantiate at least one ASCE, as it is the case in tis tutorial.
-Normally the DASUs have an arbitrary number of interconnected ASCEs: each ASCE takes, as inputs, the IASIO from the supervisor and also the output of other ASCEs allowing composition.
-At start time, the DASU build the topology of the ASCEs from the CDB then at run time it uses the topology to move the inputs to ASCEs until the last ASCE generates the output.
+Normally the DASUs have an arbitrary number of interconnected ASCEs: each ASCE takes, as inputs, the IASIOs from the supervisor and also the output of other ASCEs allowing composition.
+At start time, the DASU builds the topology of the ASCEs from the CDB then, at run time, it uses that topology to move the inputs to the ASCEs until the last ASCE generates the output.
 
-The picture below shows the Supervisor we run for this tutorial:
+The picture below shows the Supervisor we built in this tutorial:
 
 <img width="660" height="241" alt="SupDasuAsce" src="https://github.com/user-attachments/assets/d02637bc-a3df-4b02-a57d-7e7a004c8c39" />
 
 The Supervisor reads the temperature from the BSDB (1) then it forwards the input to the DASU (2). 
-The DASU forward the input the ASCE (3) that produces the output that is finally pushed in the BSDB (4).
+The DASU forwards the input to the ASCE (3) that produces the output that is finally pushed in the BSDB (4).
+
+This is the simplest scenario but already tells something:
+* Supervisors and DASUs do not make any computation
+* Supervisors and DASUs move the inputs according to the configuration
+* the ASCEs are the computational, reusable, units
+* the output of the DADU is produced by the last ASCE
+* the acyclic topology of the ASCEs into a DASU comes from the configuration and it is built at startup buy the DASU
+
+The `iasCdbChecker` checks the topology of the ASCEs and reports if there are cycles. 
+
+
 ***
 
 ⬅️ Prev: [CDB](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-CDB)
