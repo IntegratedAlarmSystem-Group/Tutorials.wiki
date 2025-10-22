@@ -32,3 +32,17 @@ To run the converter issue:
 
 The command line takes two parameters: the identifier of the converter and the path to the CDB (the parent folder of `CDB`)
 We suggest to use unique identifiers for all the IAS tools.
+
+To check if the converter is working, verify that it writes in the core topic one IASIO for each value sent by the plugin:
+```
+> iasLogDumper -b core
+```
+
+The output should show messages (dump of IASIOs) like this:
+```
+{"value":"5.0","readFromMonSysTStamp":"2025-10-22T08:15:54.713","productionTStamp":"2025-10-22T08:15:56.853","sentToConverterTStamp":"2025-10-22T08:15:56.853","receivedFromPluginTStamp":"2025-10-22T08:15:56.858","convertedProductionTStamp":"2025-10-22T08:15:56.860","sentToBsdbTStamp":"2025-10-22T08:15:56.860","mode":"UNKNOWN","iasValidity":"RELIABLE","fullRunningId":"(Fridge:MONITORED_SOFTWARE_SYSTEM)@(TutorialFilePlugin:PLUGIN)@(ConverterID:CONVERTER)@(InnerTemperature:IASIO)","valueType":"DOUBLE"}
+```
+
+As you can see the IASIOs are much more complex than the values sent by the plugin.
+What is important at this stage is to recognize the value and the type of the IASIO.
+The IASIO also contains a complex version of the identifier where it is possible to identify not only the data point but also the monitored system from where the temperature has been taken, the plugin that read the value, the converter who transformed the data and, only at the end, the identifier of the temperature.
