@@ -93,4 +93,4 @@ And check, in the core topic, if it publishes the alarm:
   "fullRunningId":"(TutorialSupervisor:SUPERVISOR)@(TemperatureDasu:DASU)@(TemperatureAsce:ASCE)@(HighTempAlarm:IASIO)","valueType":"ALARM"}
 ```
 
-Note that the core topic contains the alarm IASIO from the supervisor and the temperature IASIO from the plugin.
+Note that both the converter and the supervisor pushes IASIOs in the core core topic.
