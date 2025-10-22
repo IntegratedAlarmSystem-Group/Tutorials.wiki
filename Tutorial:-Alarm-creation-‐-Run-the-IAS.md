@@ -96,8 +96,7 @@ And check, in the core topic, if it publishes the alarm:
 Note that both the converter and the supervisor pushes IASIOs in the core core topic.
 The picture below shows the IAS tools involved in the creation of the alarm and the data flow from the file to the alarm.
 
-[AllTogether.drawio](https://github.com/user-attachments/files/23055196/AllTogether.drawio)
-
+<img width="711" height="196" alt="AllTogether" src="https://github.com/user-attachments/assets/45f5ce58-f5b6-4d74-be6a-4fa0879a53b1" />
 
 ### Inside the Supervisor
 
