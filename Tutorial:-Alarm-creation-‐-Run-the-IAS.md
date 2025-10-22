@@ -106,7 +106,9 @@ Each DASU must instantiate at least one ASCE, as it is the case in tis tutorial.
 Normally the DASUs have an arbitrary number of interconnected ASCEs: each ASCE takes, as inputs, the IASIO from the supervisor and also the output of other ASCEs allowing composition.
 At start time, the DASU build the topology of the ASCEs from the CDB then at run time it uses the topology to move the inputs to ASCEs until the last ASCE generates the output.
 
-The picture 
+The picture below shows the Supervisor we run for this tutorial:
+
+<img width="660" height="241" alt="SupDasuAsce" src="https://github.com/user-attachments/assets/d02637bc-a3df-4b02-a57d-7e7a004c8c39" />
 
 
 ***
