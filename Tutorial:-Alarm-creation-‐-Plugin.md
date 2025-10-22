@@ -170,4 +170,4 @@ The json string shows the id and the value of the command, the name of the monit
 The validity shows if the value has been retrieved by the system fast enough.
 There are also a set of timestamps that allow to check how fast the value passed through the different parts of the system.
 ***
-⬅️ Prev: [Alarm ceration tutorial](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation)
+⬅️ Prev: [Alarm craation tutorial](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation)
