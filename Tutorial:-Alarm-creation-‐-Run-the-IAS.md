@@ -10,7 +10,7 @@ The temperature is in the BSDB: the IAS can pick it up from the BSDB and start p
 
 <img width="351" height="109" alt="DataFlow-Plugin" src="https://github.com/user-attachments/assets/d70db539-8246-4a66-b5a1-e85bb95c1cc1" />
 
-At his stage, run the plugin so that it repeatedly sends the temperature it reads from the file to the plugin topic.
+At this stage, run the plugin so that it repeatedly sends the temperature it reads from the file to the plugin topic.
 
 ## Converter
 
