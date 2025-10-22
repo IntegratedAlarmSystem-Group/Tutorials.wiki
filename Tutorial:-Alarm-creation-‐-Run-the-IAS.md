@@ -129,3 +129,5 @@ The `iasCdbChecker` checks the topology of the ASCEs and reports if there are cy
 ***
 
 ⬅️ Prev: [CDB](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-CDB)
+
+➡️ Next: [Alarm GUI](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Alarm-table-GUI)
