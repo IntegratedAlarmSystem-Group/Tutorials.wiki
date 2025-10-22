@@ -62,8 +62,11 @@ The IASIO also contains a complex version of the identifier where it is possible
 Now that the IASIO is in the core topic, the alarm system can process it and produce the alarm according to the configuration in the CDB.
 
 Below a conceptual schema of thee functioning of the Supervisor:
-1. the Supervisor takes that IASIOs that must be processed (by its DASUs and ASCEs)
-1. get the processing rules from the CDB and generated the output (that is an ALARM IASIO in this case)
-1. sends the IASIO it produces to the core topic (because it is an IASIO)
+1. takes that IASIOs that must be processed (by its DASUs and ASCEs)
+1. gets the processing rules from the CDB and generates the output (that is an ALARM IASIO in this case)
+1. pushes the IASIO it produces to the core topic (because it is an IASIO)
 
 <img width="234" height="192" alt="Supervisor" src="https://github.com/user-attachments/assets/9c6d1ea2-5daf-49ee-bd7c-d19764f08f0b" />
+
+Note that the Supervisor does not produce any output until it gets all the inputs it needs: only once it gets all the inputs it produces the output.
+From the moment it produces the first output, the Supervisor pushes the output in the core topic one change and periodically _even if the input is not received anymore_.
