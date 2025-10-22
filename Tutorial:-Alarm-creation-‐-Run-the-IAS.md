@@ -100,7 +100,13 @@ Note that both the converter and the supervisor pushes IASIOs in the core core t
 As we saw in the CDB configuration, the Supervisor instantiates DASUs that, in turn instantiate ASCEs.
 
 The purpose of the Supervisor is to allow to run several DASUs in the same process otherwise the IAS needs a process for alarm it generates.
+This tutorial actually shows that it is possible to have one process to generate one single IASIOs but the Supervisor is more powerful.
 
+Each DASU must instantiate at least one ASCE, as it is the case in tis tutorial.
+Normally the DASUs have an arbitrary number of interconnected ASCEs: each ASCE takes, as inputs, the IASIO from the supervisor and also the output of other ASCEs allowing composition.
+At start time, the DASU build the topology of the ASCEs from the CDB then at run time it uses the topology to move the inputs to ASCEs until the last ASCE generates the output.
+
+The picture 
 
 
 ***
