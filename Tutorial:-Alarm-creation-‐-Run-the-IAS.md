@@ -12,3 +12,8 @@ The temperature is in the BSDB: the IAS can pick it up from the BSDB and start p
 
 ## Converter
 
+The data sent by the plugin needs to be manipulated before being processed by the IAS in fact,The plugin does not produce IASIOs but a slightly different data type that is easier to process.
+That data type needs to be converted to a suitable data type for the IAS, a IASIO: as explained in the previous section of the tutorial the IAS only recognizes and processes IASIOs whose description has been given in the CDB.
+
+The Converter is the only tool that does not require an entry in the CDB: it connects to the BSDB, reads the configuration of the IASIO and gets the data sent to the plugin topic and convert them to IASIO that finally writes in another kafka topic, the core.
+This ensures that the data in the core topic are always well formed and cannot corrupt the processing of the data done by the other IAS tools.
