@@ -69,4 +69,7 @@ Below a conceptual schema of thee functioning of the Supervisor:
 <img width="234" height="192" alt="Supervisor" src="https://github.com/user-attachments/assets/9c6d1ea2-5daf-49ee-bd7c-d19764f08f0b" />
 
 Note that the Supervisor does not produce any output until it gets all the inputs it needs: only once it gets all the inputs it produces the output.
-From the moment it produces the first output, the Supervisor pushes the output in the core topic one change and periodically _even if the input is not received anymore_.
+From the moment it produces the first output, the Supervisor pushes the output in the core topic on change and periodically _even if the input is not received anymore_.
+That behavior can be checked by killing the plugin or the supervisor: the temperature is not push anymore in the core topic but the supervisor continues pushing the output.
+To signal that the output provided by the Supervisor might not reflect the status of the monitored system (the temperature could have changed by the plugin is not sending the new value), the Supervisor marks that output with UNRELIABLE **validity**. 
+IF the plugin is restarted, the output of the Supervisor becomes RELIABLE again.
