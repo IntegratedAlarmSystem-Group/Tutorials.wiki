@@ -311,3 +311,5 @@ If everything has been done correctly, `iasCdbChecker` shall terminate without a
 
 ***
 ⬅️ Prev: [Plugin](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Plugin)
+
+➡️ Next: [Run the IAS](https://github.com/IntegratedAlarmSystem-Group/Tutorials/wiki/Tutorial:-Alarm-creation-%E2%80%90-Run-the-IAS)
