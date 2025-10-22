@@ -1,4 +1,4 @@
-# Description
+# Introduction
 
 The plugin reads a floating point number from a text file and sends it to the IAS.
 To send a new value to the alarm system, the user must write a new value in the file.
